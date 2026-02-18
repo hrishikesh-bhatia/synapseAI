@@ -1,0 +1,4 @@
+*__pycahce__*
+*.pyc
+models/best.pt
+output_videos/output_video.avi
